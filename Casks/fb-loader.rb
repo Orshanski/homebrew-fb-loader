@@ -1,6 +1,6 @@
 cask "fb-loader" do
-  version "2.0.3"
-  sha256 "9802bd3c57416bdb373fb3b4a310e76db55e1aa67253add0aebb172f35b59985"
+  version "2.1.0"
+  sha256 "770b2f9ab3046eeb0236161e4376ec2edddc45e96e98a53689dc351d6ed9c5c2"
 
   url "https://github.com/Orshanski/fb-loader/releases/download/v#{version}/FB.Loader-#{version}.dmg"
   name "FB Loader"
